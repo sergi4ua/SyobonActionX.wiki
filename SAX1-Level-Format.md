@@ -49,6 +49,8 @@ Each SAX file starts with a header describing the level format, music to use, et
 The first line in this version always begins with:
 
 `SERGIOUS_SAX1`
+or
+`TPAK_@SAX1` (protected level)
 
 This tells the game to use SAX1 level loading algorithm.
 
